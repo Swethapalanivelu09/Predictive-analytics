@@ -1,0 +1,5 @@
+Model,MAE,RMSE,MAPE_%,R2
+Holt-Winters,69248.53,79123.8,2.68,0.92
+Linear Regression,68444.52,79963.75,2.73,0.92
+Random Forest (lags),215504.62,282134.65,7.8,-0.05
+Seasonal Naive (baseline),346515.6,351634.74,13.45,-0.63
